@@ -1,0 +1,1 @@
+# Prvni script na debug
